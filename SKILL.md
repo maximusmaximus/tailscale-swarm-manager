@@ -204,6 +204,6 @@ All infrastructure data is stored in `memory/infrastructure-state.json`:
 ## GitHub Repository
 
 The skill itself (this SKILL.md, scripts, and templates) is published as a public repo:
-- **Repo**: `infrastructure-overseer`
+- **Repo**: `tailscale-swarm-manager`
 - **Contents**: SKILL.md, scan scripts, state template, setup guide
 - **No secrets in repo** — all credentials stay in env vars or local state files

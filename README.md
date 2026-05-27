@@ -1,4 +1,4 @@
-# Infrastructure Overseer
+# Tailscale Swarm Manager
 
 An OpenClaw skill for automated infrastructure auditing, updating, and monitoring across a Tailscale network.
 
@@ -33,7 +33,7 @@ sudo tailscale up --ssh
 
 ### 2. Install the Skill
 
-Copy or symlink the `infrastructure-overseer/` directory into your OpenClaw skills directory.
+Copy or symlink the `tailscale-swarm-manager/` directory into your OpenClaw skills directory.
 
 ### 3. Run a Scan
 
@@ -90,7 +90,7 @@ This gives you a map of which machines have access to which services.
 ## Architecture
 
 ```
-infrastructure-overseer/
+tailscale-swarm-manager/
 ├── SKILL.md                          # Skill definition & procedures
 ├── README.md                         # This file
 ├── scripts/
